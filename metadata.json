@@ -1,0 +1,6 @@
+{
+  "name": "Apex Drift Lab",
+  "description": "Interactive 2D drift physics simulator comparing simplified game velocity-projection physics with a realistic Pacejka tire model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
